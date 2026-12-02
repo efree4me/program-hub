@@ -1,0 +1,36 @@
+name: 개선 요청 또는 사용 의견
+description: Calendar, ShortcutBar, ProjectExp에 대한 아이디어와 의견을 남겨 주세요.
+title: "[의견] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        의견은 공개됩니다. 비밀번호, API 키, OAuth 토큰, 개인 일정이나 연락처는 적지 마세요.
+  - type: dropdown
+    id: program
+    attributes:
+      label: 프로그램
+      options:
+        - Calendar
+        - ShortcutBar
+        - ProjectExp
+        - 홈페이지
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 의견 종류
+      options:
+        - 개선 요청
+        - 사용 의견
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 내용
+      description: 어떤 점을 바꾸면 좋은지, 또는 어떤 경험을 하셨는지 적어 주세요.
+      placeholder: 구체적인 상황과 제안을 적어 주세요.
+    validations:
+      required: true
